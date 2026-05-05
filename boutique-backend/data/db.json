@@ -1,0 +1,224 @@
+{
+  "users": [
+    {
+      "id": "admin",
+      "name": "Admin",
+      "email": "admin@sararoyal.com",
+      "password": "admin123",
+      "role": "admin",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "collections": [
+    {
+      "id": "suit-stitching",
+      "name": "Suit Stitching",
+      "serviceId": "suit-stitching",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "kurti-stitching",
+      "name": "Kurti Stitching",
+      "serviceId": "kurti-stitching",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "designer-suits",
+      "name": "Designer Suits",
+      "serviceId": "designer-suits",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "anarkali-suits",
+      "name": "Anarkali Suits",
+      "serviceId": "anarkali-suits",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "pant-plazo",
+      "name": "Pant / Plazo",
+      "serviceId": "pant-plazo",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Royal Ivory Lawn Suit",
+      "description": "A breathtaking ivory lawn suit adorned with delicate hand-embroidered motifs. Crafted for the woman who commands every room she enters. Includes fully lined dupatta with embroidered border.",
+      "stitchingPrice": 4500,
+      "categoryId": "suit-stitching",
+      "imageUrl": "/images/punjabi_1.jpg",
+      "imageName": "punjabi_1.jpg",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "name": "Midnight Navy Formal",
+      "description": "Deep navy chiffon three-piece formal suit with silver thread work. Perfect for evening gatherings and celebrations. The intricate silver embroidery adds a touch of celestial elegance.",
+      "stitchingPrice": 7800,
+      "categoryId": "designer-suits",
+      "imageUrl": "/images/Designer_Suits1.jpg",
+      "imageName": "Designer_Suits1.jpg",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "name": "Blush Rose Bridal Set",
+      "description": "An ethereal blush rose bridal ensemble featuring heavy zardozi and kundan embellishments. Designed for the modern bride who desires timeless sophistication. Complete with matching lehenga and dupatta.",
+      "stitchingPrice": 35000,
+      "categoryId": "anarkali-suits",
+      "imageUrl": "/images/Designer_Suits2.jpg",
+      "imageName": "Designer_Suits2.jpg",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "name": "Sage Garden Casual",
+      "description": "Effortlessly chic sage green cotton suit with minimal printed motifs. Ideal for relaxed afternoons and casual outings. Light, breathable fabric keeps you comfortable all day.",
+      "stitchingPrice": 2800,
+      "categoryId": "kurti-stitching",
+      "imageUrl": "/images/kurti_1.jpg",
+      "imageName": "kurti_1.jpg",
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "services": [
+    {
+      "id": "suit-stitching",
+      "title": "Suit Stitching",
+      "description": "Perfectly tailored suits designed for comfort and elegance.",
+      "icon": "SS",
+      "imageUrl": "/images/punjabi_1.jpg",
+      "imageName": "punjabi_1.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "kurti-stitching",
+      "title": "Kurti Stitching",
+      "description": "Stylish kurtis crafted with precision and modern designs.",
+      "icon": "KS",
+      "imageUrl": "/images/kurti_1.jpg",
+      "imageName": "kurti_1.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "suit-salwar",
+      "title": "Suit Salwar",
+      "description": "Complete suit & salwar stitching with clean finishing and perfect fall.",
+      "icon": "SSW",
+      "imageUrl": "/images/punjabi_3.jpg",
+      "imageName": "punjabi_3.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "anarkali-suits",
+      "title": "Anarkali Suits",
+      "description": "Flared Anarkali stitching with graceful silhouette and premium detailing.",
+      "icon": "AS",
+      "imageUrl": "/images/Designer_Suits2.jpg",
+      "imageName": "Designer_Suits2.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "blouse-stitching",
+      "title": "Blouse Stitching",
+      "description": "Custom blouse stitching with neat cuts, lining, and comfortable fitting.",
+      "icon": "BS",
+      "imageUrl": "/images/Designer_Suits4.jpg",
+      "imageName": "Designer_Suits4.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "pant-plazo",
+      "title": "Pant / Plazo",
+      "description": "Pant and plazo stitching tailored for comfort, movement, and style.",
+      "icon": "PP",
+      "imageUrl": "/images/plazzo_1.jpg",
+      "imageName": "plazzo_1.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "gown-stitching",
+      "title": "Gown Stitching",
+      "description": "Elegant gown stitching with refined drape, structure, and finishing.",
+      "icon": "GS",
+      "imageUrl": "/images/Designer_Suits3.jpg",
+      "imageName": "Designer_Suits3.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "designer-suits",
+      "title": "Designer Suits",
+      "description": "Designer suit stitching with premium cuts, finishing, and detailing.",
+      "icon": "DS",
+      "imageUrl": "/images/Designer_Suits1.jpg",
+      "imageName": "Designer_Suits1.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "custom-designs",
+      "title": "Custom Designs",
+      "description": "Share your inspiration and measurements; we stitch your custom design.",
+      "icon": "CD",
+      "imageUrl": "/images/punjabi_2.jpg",
+      "imageName": "punjabi_2.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "kids-wear",
+      "title": "Kids Wear",
+      "description": "Kids stitching with soft finishing and comfortable fitting for all-day wear.",
+      "icon": "KW",
+      "imageUrl": "/images/kurti_2.jpg",
+      "imageName": "kurti_2.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "alteration-services",
+      "title": "Alteration Services",
+      "description": "Adjustments and alterations for perfect fit: length, waist, sleeves, and more.",
+      "icon": "ALT",
+      "imageUrl": "/images/kurti_1.jpg",
+      "imageName": "kurti_1.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "stitching-classes",
+      "title": "Stitching Classes",
+      "description": "Learn stitching basics to advanced with guided practice and boutique tips.",
+      "icon": "CLS",
+      "imageUrl": "/images/punjabi_4.jpg",
+      "imageName": "punjabi_4.jpg",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z"
+    }
+  ]
+}
