@@ -16,6 +16,7 @@ import {
 import "./Header.scss";
 import Image from "next/image";
 import logo from "../../../../public/images/logo_3.png";
+import logoIcon from "../../../../public/images/logo_icon.png";
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },
@@ -44,12 +45,17 @@ const Header: React.FC = () => {
   return (
     <>
       <header className={`boutique_header ${scrolled ? "scrolled" : ""}`}>
+        <div className="header_top_banner">
+          <Link href="/#hiring" className="banner_link">
+            <span className="blink_text">✦ WE ARE HIRING! ✦</span>
+            <span className="banner_sub">Female Staff Required - Apply Now</span>
+          </Link>
+        </div>
         <Container className="boutique_header_inner">
 
           <Link href="/" className="boutique_header_brand">
-            {/* <span className="brand_icon" aria-hidden="true">✦</span>
-            <span className="brand_text">Royal Boutique</span> */}
-            <Image src={logo} alt="Logo" />
+            <Image src={logo} alt="Logo" className="d-none d-md-block " />
+            <Image src={logoIcon} alt="Logo" className="d-block d-md-none " />
           </Link>
 
           <nav className="boutique_header_desktop" aria-label="Main navigation">

@@ -6,21 +6,25 @@
   left: 0;
   right: 0;
   z-index: 1030;
-  padding: 1.1rem 0;
   background: transparent;
-  transition:
-    background 0.4s ease,
-    padding 0.3s ease,
-    backdrop-filter 0.4s ease,
-    border-color 0.4s ease;
+  transition: all 0.3s ease-in-out;
   border-bottom: 1px solid transparent;
 
   &.scrolled {
-    background: var(--boutique-nav-bg);
-    backdrop-filter: blur(24px);
-    -webkit-backdrop-filter: blur(24px);
+    backdrop-filter: blur(30px);
     border-bottom-color: var(--boutique-border);
-    padding: 0.7rem 0;
+
+    .header_top_banner {
+      height: 0;
+      padding-top: 0;
+      padding-bottom: 0;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .boutique_header_inner {
+      padding: 0.7rem 1rem;
+    }
 
     .brand_text,
     .header_nav_link {
@@ -29,11 +33,65 @@
   }
 }
 
+.header_top_banner {
+  background: var(--boutiqueGoldGradient);
+  text-align: center;
+  padding: 0.45rem 1rem;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  height: auto;
+  opacity: 1;
+
+  .banner_link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    text-decoration: none;
+    color: var(--navy-black);
+  }
+
+  .blink_text {
+    font-weight: 800;
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    animation: blinkBanner 1.5s infinite;
+  }
+
+  .banner_sub {
+    font-weight: 600;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    opacity: 0.85;
+
+    @media (max-width: 575px) {
+      display: none;
+    }
+  }
+}
+
+@keyframes blinkBanner {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.2;
+  }
+}
+
 .boutique_header_inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1.25rem;
+  padding: 1.1rem 1rem;
+  transition: padding 0.3s ease;
+
+  @media (max-width: 991px) {
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+  }
 }
 .boutique_header_brand {
   display: flex;
@@ -44,26 +102,9 @@
 
   img {
     width: 230px;
-    object-fit: cover;
-  }
 
-  .brand_icon {
-    color: var(--gold);
-    font-size: 1.15rem;
-    line-height: 1;
-  }
-
-  .brand_text {
-    font-family: $playfair;
-    font-size: 1.15rem;
-    font-weight: 700;
-    color: var(--ivory-text);
-    letter-spacing: 0.02em;
-    white-space: nowrap;
-    transition: color 0.3s ease;
-
-    @media (max-width: 480px) {
-      font-size: 1rem;
+    @media (max-width: 991px) {
+      width: 50px;
     }
   }
 }
